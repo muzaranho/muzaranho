@@ -1,6 +1,6 @@
 [![Gabriel Muzaranho, desenvolvedor full stack](capa.png)](https://muzaranho.github.io/)
 
-Sou desenvolvedor full stack na B-Tech Soluções, em Piracicaba. Trabalho do banco de dados à tela e também atendo o suporte, então vejo de perto como as pessoas usam o que eu desenvolvo.
+Sou desenvolvedor full stack na B-Tech Soluções, em Piracicaba. Também atendo o suporte, então vejo de perto como as pessoas usam o que eu desenvolvo.
 
 **[Portfólio](https://muzaranho.github.io/)** | **[LinkedIn](https://www.linkedin.com/in/muzaranho/)** | **[Currículo](https://muzaranho.github.io/curriculo/Gabriel-Muzaranho-Curriculo.pdf)** | **[Portfolio in English](https://muzaranho.github.io/en/)**
 
