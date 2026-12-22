@@ -50,20 +50,22 @@ O código pertence à empresa e é privado. As imagens são das simulações do 
 
 <table>
   <tr>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="" width="36" height="36"><br><sub>C#</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="" width="36" height="36"><br><sub>.NET</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="36" height="36"><br><sub>SQL Server</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="" width="36" height="36"><br><sub>TypeScript</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="" width="36" height="36"><br><sub>React</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" alt="" width="36" height="36"><br><sub>Next.js</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="" width="36" height="36"><br><sub>C#</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="" width="36" height="36"><br><sub>.NET</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="36" height="36"><br><sub>SQL Server</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="" width="36" height="36"><br><sub>TypeScript</sub></td>
   </tr>
   <tr>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="" width="36" height="36"><br><sub>Tailwind CSS</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="" width="36" height="36"><br><sub>JavaScript</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="" width="36" height="36"><br><sub>Playwright</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="" width="36" height="36"><br><sub>GitHub Actions</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="" width="36" height="36"><br><sub>Docker</sub></td>
-    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="" width="36" height="36"><br><sub>Git</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="" width="36" height="36"><br><sub>React</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" alt="" width="36" height="36"><br><sub>Next.js</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="" width="36" height="36"><br><sub>Tailwind CSS</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="" width="36" height="36"><br><sub>JavaScript</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="" width="36" height="36"><br><sub>Playwright</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="" width="36" height="36"><br><sub>GitHub Actions</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="" width="36" height="36"><br><sub>Docker</sub></td>
+    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="" width="36" height="36"><br><sub>Git</sub></td>
   </tr>
 </table>
 
