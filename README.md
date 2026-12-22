@@ -17,59 +17,33 @@ Sou desenvolvedor full stack na [B-Tech Soluções](https://btechsolucoes.com.br
 
 ## Projetos profissionais
 
-<table>
-  <tr>
-    <td width="44%"><a href="https://muzaranho.github.io/#sistemas"><img src="imagens/erp.png" alt="Simulação do ERP: pedido e etapas da emissão da nota fiscal"></a></td>
-    <td valign="top">
-      <h3>ERP fiscal</h3>
-      <p>Emissão de notas fiscais e gestão de pedidos, estoque, financeiro e comissões, com dados isolados por empresa. A API tem mais de 3 mil testes automatizados.</p>
-      <p><b>Atuação:</b> principal desenvolvedor<br><b>Tecnologias:</b> C#, .NET, SQL Server, Next.js e TypeScript</p>
-    </td>
-  </tr>
-  <tr>
-    <td><a href="https://muzaranho.github.io/#loja"><img src="imagens/loja.png" alt="Simulação de uma loja virtual com três produtos"></a></td>
-    <td valign="top">
-      <h3>E-commerce multi-tenant</h3>
-      <p>Cada empresa tem domínio, layout e catálogo próprios, com vendas integradas ao ERP, ao Mercado Pago e ao Melhor Envio.</p>
-      <p><b>Atuação:</b> único desenvolvedor<br><b>Tecnologias:</b> Next.js, TypeScript e .NET</p>
-    </td>
-  </tr>
-  <tr>
-    <td><a href="https://muzaranho.github.io/#btrack"><img src="imagens/btrack.png" alt="Simulação do BTrack: consumo de um computador em tempo real"></a></td>
-    <td valign="top">
-      <h3>BTrack</h3>
-      <p>Monitoramento de computadores Windows em tempo real, com alertas, inventário e acesso remoto.</p>
-      <p><b>Atuação:</b> único desenvolvedor<br><b>Tecnologias:</b> .NET, SignalR e JavaScript</p>
-    </td>
-  </tr>
-</table>
+**[ERP fiscal](https://muzaranho.github.io/#sistemas)**<br>
+Emissão de notas fiscais e gestão de pedidos, estoque, financeiro e comissões, com dados isolados por empresa. A API tem mais de 3 mil testes automatizados. Atuo como principal desenvolvedor, com C#, .NET, SQL Server, Next.js e TypeScript.
 
-O código pertence à empresa e é privado. As imagens são das simulações do meu [portfólio](https://muzaranho.github.io/#sistemas), com dados fictícios, que você pode testar no navegador.
+**[E-commerce multi-tenant](https://muzaranho.github.io/#loja)**<br>
+Cada empresa tem domínio, layout e catálogo próprios, com vendas integradas ao ERP, ao Mercado Pago e ao Melhor Envio. Desenvolvi sozinho, com Next.js, TypeScript e .NET.
+
+**[BTrack](https://muzaranho.github.io/#btrack)**<br>
+Monitoramento de computadores Windows em tempo real, com alertas, inventário e acesso remoto. Desenvolvi sozinho, com .NET, SignalR e JavaScript.
+
+O código pertence à empresa e é privado. Cada link abre uma simulação no meu portfólio, com dados fictícios.
 
 ## Tecnologias
 
-<table>
-  <tr>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="" width="36" height="36"><br><sub>C#</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="" width="36" height="36"><br><sub>.NET</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="36" height="36"><br><sub>SQL Server</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="" width="36" height="36"><br><sub>TypeScript</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="" width="36" height="36"><br><sub>React</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" alt="" width="36" height="36"><br><sub>Next.js</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="" width="36" height="36"><br><sub>Tailwind CSS</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="" width="36" height="36"><br><sub>JavaScript</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="" width="36" height="36"><br><sub>Playwright</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="" width="36" height="36"><br><sub>GitHub Actions</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="" width="36" height="36"><br><sub>Docker</sub></td>
-    <td align="center" width="210"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="" width="36" height="36"><br><sub>Git</sub></td>
-  </tr>
-</table>
-
-Também utilizo ASP.NET Core, Entity Framework Core, SignalR e xUnit.
+<p>
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/csharp-claro.png"><img src="imagens/icones/csharp-escuro.png" alt="C#" title="C#" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/dotnetcore-claro.png"><img src="imagens/icones/dotnetcore-escuro.png" alt=".NET" title=".NET" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/microsoftsqlserver-claro.png"><img src="imagens/icones/microsoftsqlserver-escuro.png" alt="SQL Server" title="SQL Server" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/typescript-claro.png"><img src="imagens/icones/typescript-escuro.png" alt="TypeScript" title="TypeScript" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/react-claro.png"><img src="imagens/icones/react-escuro.png" alt="React" title="React" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/nextjs-claro.png"><img src="imagens/icones/nextjs-escuro.png" alt="Next.js" title="Next.js" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/tailwindcss-claro.png"><img src="imagens/icones/tailwindcss-escuro.png" alt="Tailwind CSS" title="Tailwind CSS" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/javascript-claro.png"><img src="imagens/icones/javascript-escuro.png" alt="JavaScript" title="JavaScript" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/playwright-claro.png"><img src="imagens/icones/playwright-escuro.png" alt="Playwright" title="Playwright" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/githubactions-claro.png"><img src="imagens/icones/githubactions-escuro.png" alt="GitHub Actions" title="GitHub Actions" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/docker-claro.png"><img src="imagens/icones/docker-escuro.png" alt="Docker" title="Docker" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/git-claro.png"><img src="imagens/icones/git-escuro.png" alt="Git" title="Git" height="24"></picture>
+</p>
 
 ## Formação
 
