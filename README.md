@@ -31,17 +31,17 @@ O código pertence à empresa e é privado. Cada link abre uma simulação no me
 ## Tecnologias
 
 <p>
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/csharp-claro.png"><img src="imagens/icones/csharp-escuro.png" alt="C#" title="C#" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/dotnetcore-claro.png"><img src="imagens/icones/dotnetcore-escuro.png" alt=".NET" title=".NET" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/microsoftsqlserver-claro.png"><img src="imagens/icones/microsoftsqlserver-escuro.png" alt="SQL Server" title="SQL Server" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/typescript-claro.png"><img src="imagens/icones/typescript-escuro.png" alt="TypeScript" title="TypeScript" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/react-claro.png"><img src="imagens/icones/react-escuro.png" alt="React" title="React" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/nextjs-claro.png"><img src="imagens/icones/nextjs-escuro.png" alt="Next.js" title="Next.js" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/tailwindcss-claro.png"><img src="imagens/icones/tailwindcss-escuro.png" alt="Tailwind CSS" title="Tailwind CSS" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/javascript-claro.png"><img src="imagens/icones/javascript-escuro.png" alt="JavaScript" title="JavaScript" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/playwright-claro.png"><img src="imagens/icones/playwright-escuro.png" alt="Playwright" title="Playwright" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/githubactions-claro.png"><img src="imagens/icones/githubactions-escuro.png" alt="GitHub Actions" title="GitHub Actions" height="24"></picture> &nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/docker-claro.png"><img src="imagens/icones/docker-escuro.png" alt="Docker" title="Docker" height="24"></picture> &nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/csharp-claro.png"><img src="imagens/icones/csharp-escuro.png" alt="C#" title="C#" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/dotnetcore-claro.png"><img src="imagens/icones/dotnetcore-escuro.png" alt=".NET" title=".NET" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/microsoftsqlserver-claro.png"><img src="imagens/icones/microsoftsqlserver-escuro.png" alt="SQL Server" title="SQL Server" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/typescript-claro.png"><img src="imagens/icones/typescript-escuro.png" alt="TypeScript" title="TypeScript" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/react-claro.png"><img src="imagens/icones/react-escuro.png" alt="React" title="React" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/nextjs-claro.png"><img src="imagens/icones/nextjs-escuro.png" alt="Next.js" title="Next.js" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/tailwindcss-claro.png"><img src="imagens/icones/tailwindcss-escuro.png" alt="Tailwind CSS" title="Tailwind CSS" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/javascript-claro.png"><img src="imagens/icones/javascript-escuro.png" alt="JavaScript" title="JavaScript" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/playwright-claro.png"><img src="imagens/icones/playwright-escuro.png" alt="Playwright" title="Playwright" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/githubactions-claro.png"><img src="imagens/icones/githubactions-escuro.png" alt="GitHub Actions" title="GitHub Actions" height="24"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/docker-claro.png"><img src="imagens/icones/docker-escuro.png" alt="Docker" title="Docker" height="24"></picture>&nbsp;&nbsp;
   <picture><source media="(prefers-color-scheme: light)" srcset="imagens/icones/git-claro.png"><img src="imagens/icones/git-escuro.png" alt="Git" title="Git" height="24"></picture>
 </p>
 
