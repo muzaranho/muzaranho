@@ -50,22 +50,24 @@ O código pertence à empresa e é privado. As imagens são das simulações do 
 
 <table>
   <tr>
-    <td><b>Back-end</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="" height="20" align="center"> C# &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="" height="20" align="center"> .NET e ASP.NET Core &nbsp;&nbsp; Entity Framework &nbsp;&nbsp; SignalR</td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="" width="36" height="36"><br><sub>C#</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="" width="36" height="36"><br><sub>.NET</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="36" height="36"><br><sub>SQL Server</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="" width="36" height="36"><br><sub>TypeScript</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="" width="36" height="36"><br><sub>React</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" alt="" width="36" height="36"><br><sub>Next.js</sub></td>
   </tr>
   <tr>
-    <td><b>Front-end</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="" height="20" align="center"> TypeScript &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="" height="20" align="center"> React &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" alt="" height="20" align="center"> Next.js &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="" height="20" align="center"> Tailwind CSS</td>
-  </tr>
-  <tr>
-    <td><b>Banco de dados</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" height="20" align="center"> SQL Server</td>
-  </tr>
-  <tr>
-    <td><b>Testes e entrega</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="" height="20" align="center"> Playwright &nbsp;&nbsp; xUnit &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="" height="20" align="center"> GitHub Actions &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="" height="20" align="center"> Docker</td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="" width="36" height="36"><br><sub>Tailwind CSS</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="" width="36" height="36"><br><sub>JavaScript</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="" width="36" height="36"><br><sub>Playwright</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="" width="36" height="36"><br><sub>GitHub Actions</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="" width="36" height="36"><br><sub>Docker</sub></td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="" width="36" height="36"><br><sub>Git</sub></td>
   </tr>
 </table>
+
+Também utilizo ASP.NET Core, Entity Framework Core, SignalR e xUnit.
 
 ## Formação
 
