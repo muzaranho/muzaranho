@@ -1,24 +1,22 @@
-<a href="https://muzaranho.github.io/">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="imagens/painel-claro-celular.png">
-    <source media="(max-width: 600px)" srcset="imagens/painel-escuro-celular.png">
-    <source media="(prefers-color-scheme: light)" srcset="imagens/painel-claro.png">
-    <img src="imagens/painel-escuro.png" alt="Gabriel Muzaranho, desenvolvedor full stack na B-Tech Soluções, em Piracicaba, SP. Trabalha com C#, .NET, ASP.NET Core, SignalR, TypeScript, React, Next.js, Tailwind CSS, SQL Server, xUnit, Playwright, GitHub Actions e Docker." width="100%">
-  </picture>
-</a>
+# Gabriel Muzaranho
 
-<p>
-  <a href="https://muzaranho.github.io/"><img src="imagens/botao-portfolio.png" alt="Portfólio" height="36"></a>
-  <a href="https://www.linkedin.com/in/muzaranho/"><img src="imagens/botao-linkedin.png" alt="LinkedIn" height="36"></a>
-  <a href="https://muzaranho.github.io/curriculo/Gabriel-Muzaranho-Curriculo.pdf"><img src="imagens/botao-curriculo.png" alt="Currículo em PDF" height="36"></a>
-  <a href="mailto:gemuza.dev@gmail.com"><img src="imagens/botao-email.png" alt="E-mail" height="36"></a>
-  <a href="https://muzaranho.github.io/en/"><img src="imagens/botao-ingles.png" alt="Portfolio in English" height="36"></a>
-</p>
+**Desenvolvedor full stack** na B-Tech Soluções, em Piracicaba, SP.
 
-**[ERP fiscal](https://muzaranho.github.io/#sistemas):** notas fiscais, pedidos, estoque, financeiro e comissões, com dados isolados por empresa e mais de 3 mil testes automatizados na API.
+## Sobre mim
 
-**[E-commerce multi-tenant](https://muzaranho.github.io/#loja):** cada empresa com domínio, layout e catálogo próprios, integrado ao ERP, ao Mercado Pago e ao Melhor Envio.
+Desenvolvo sistemas de gestão, lojas virtuais e sites, com back-end em C# e .NET e front-end em React e Next.js. Minha rotina inclui APIs, banco de dados em SQL Server, testes automatizados e suporte técnico.
 
-**[BTrack](https://muzaranho.github.io/#btrack):** monitoramento de computadores Windows em tempo real, com alertas, inventário e acesso remoto.
+- **Back-end:** `C#` `.NET` `ASP.NET Core` `SignalR`
+- **Front-end:** `TypeScript` `React` `Next.js` `Tailwind CSS`
+- **Banco de dados:** `SQL Server`
+- **Testes:** `xUnit` `Playwright`
+- **Formação:** técnico em Desenvolvimento de Sistemas, ETEC
 
-O código pertence à empresa e é privado. Cada link abre uma simulação no meu portfólio, com dados fictícios.
+## Skills
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,tailwind,html,css,docker,githubactions,git" alt="C#, .NET, TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS, Docker, GitHub Actions e Git" height="40">
+
+## Contato
+
+<a href="https://www.linkedin.com/in/muzaranho/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40"></a>
+<a href="mailto:gemuza.dev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="E-mail: gemuza.dev@gmail.com" height="40"></a>
