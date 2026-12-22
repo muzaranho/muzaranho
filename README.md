@@ -1,20 +1,72 @@
-[![Gabriel Muzaranho, desenvolvedor full stack](capa.png)](https://muzaranho.github.io/)
+<a href="https://muzaranho.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="imagens/banner-claro.png">
+    <img src="imagens/banner-escuro.png" alt="Gabriel Muzaranho, desenvolvedor full stack" width="100%">
+  </picture>
+</a>
 
-Sou desenvolvedor full stack na B-Tech Soluções, em Piracicaba. Também atendo o suporte, então vejo de perto como as pessoas usam o que eu desenvolvo.
+<p>
+  <a href="https://muzaranho.github.io/"><img src="imagens/botao-portfolio.png" alt="Portfólio" height="40"></a>
+  <a href="https://www.linkedin.com/in/muzaranho/"><img src="imagens/botao-linkedin.png" alt="LinkedIn" height="40"></a>
+  <a href="https://muzaranho.github.io/curriculo/Gabriel-Muzaranho-Curriculo.pdf"><img src="imagens/botao-curriculo.png" alt="Currículo em PDF" height="40"></a>
+  <a href="mailto:gemuza.dev@gmail.com"><img src="imagens/botao-email.png" alt="E-mail" height="40"></a>
+  <a href="https://muzaranho.github.io/en/"><img src="imagens/botao-ingles.png" alt="Portfolio in English" height="40"></a>
+</p>
 
-**[Portfólio](https://muzaranho.github.io/)** | **[LinkedIn](https://www.linkedin.com/in/muzaranho/)** | **[Currículo](https://muzaranho.github.io/curriculo/Gabriel-Muzaranho-Curriculo.pdf)** | **[Portfolio in English](https://muzaranho.github.io/en/)**
+Sou desenvolvedor full stack na [B-Tech Soluções](https://btechsolucoes.com.br/), em Piracicaba, SP. Desenvolvo sistemas de gestão, lojas virtuais e sites com C#, .NET, Next.js e SQL Server, e também presto suporte técnico aos usuários.
 
-### Sistemas que desenvolvo na B-Tech
+## Projetos profissionais
 
-- **ERP fiscal:** notas fiscais, pedidos, estoque, financeiro e comissões de várias empresas. Sou o principal desenvolvedor.
-- **E-commerce multi-tenant:** cada loja com domínio e visual próprios, ligada ao ERP. Fiz sozinho.
-- **BTrack:** monitoramento e acesso remoto de computadores Windows em tempo real. Fiz sozinho.
+<table>
+  <tr>
+    <td width="44%"><a href="https://muzaranho.github.io/#sistemas"><img src="imagens/erp.png" alt="Simulação do ERP: pedido e etapas da emissão da nota fiscal"></a></td>
+    <td valign="top">
+      <h3>ERP fiscal</h3>
+      <p>Emissão de notas fiscais e gestão de pedidos, estoque, financeiro e comissões, com dados isolados por empresa. A API tem mais de 3 mil testes automatizados.</p>
+      <p><b>Atuação:</b> principal desenvolvedor<br><b>Tecnologias:</b> C#, .NET, SQL Server, Next.js e TypeScript</p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://muzaranho.github.io/#loja"><img src="imagens/loja.png" alt="Simulação de uma loja virtual com três produtos"></a></td>
+    <td valign="top">
+      <h3>E-commerce multi-tenant</h3>
+      <p>Cada empresa tem domínio, layout e catálogo próprios, com vendas integradas ao ERP, ao Mercado Pago e ao Melhor Envio.</p>
+      <p><b>Atuação:</b> único desenvolvedor<br><b>Tecnologias:</b> Next.js, TypeScript e .NET</p>
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://muzaranho.github.io/#btrack"><img src="imagens/btrack.png" alt="Simulação do BTrack: consumo de um computador em tempo real"></a></td>
+    <td valign="top">
+      <h3>BTrack</h3>
+      <p>Monitoramento de computadores Windows em tempo real, com alertas, inventário e acesso remoto.</p>
+      <p><b>Atuação:</b> único desenvolvedor<br><b>Tecnologias:</b> .NET, SignalR e JavaScript</p>
+    </td>
+  </tr>
+</table>
 
-O código é da empresa e fica privado, mas dá para testar uma simulação de cada um no [portfólio](https://muzaranho.github.io/#sistemas).
+O código pertence à empresa e é privado. As imagens são das simulações do meu [portfólio](https://muzaranho.github.io/#sistemas), com dados fictícios, que você pode testar no navegador.
 
-### Tecnologias
+## Tecnologias
 
-- **Back-end:** C#, .NET, ASP.NET Core, Entity Framework, SignalR
-- **Front-end:** TypeScript, React, Next.js, Tailwind CSS
-- **Banco de dados:** SQL Server
-- **Testes e entrega:** xUnit, Playwright, GitHub Actions
+<table>
+  <tr>
+    <td><b>Back-end</b></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="" height="20" align="center"> C# &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="" height="20" align="center"> .NET e ASP.NET Core &nbsp;&nbsp; Entity Framework &nbsp;&nbsp; SignalR</td>
+  </tr>
+  <tr>
+    <td><b>Front-end</b></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="" height="20" align="center"> TypeScript &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="" height="20" align="center"> React &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" alt="" height="20" align="center"> Next.js &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="" height="20" align="center"> Tailwind CSS</td>
+  </tr>
+  <tr>
+    <td><b>Banco de dados</b></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" height="20" align="center"> SQL Server</td>
+  </tr>
+  <tr>
+    <td><b>Testes e entrega</b></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" alt="" height="20" align="center"> Playwright &nbsp;&nbsp; xUnit &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="" height="20" align="center"> GitHub Actions &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="" height="20" align="center"> Docker</td>
+  </tr>
+</table>
+
+## Formação
+
+Técnico em Desenvolvimento de Sistemas, integrado ao ensino médio, pela ETEC Dep. Ary de Camargo Pedroso (2022 a 2024). Cursos complementares em Java, PHP, Python e segurança da informação.
